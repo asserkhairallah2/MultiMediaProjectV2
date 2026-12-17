@@ -13,6 +13,7 @@ GameObject:
   - component: {fileID: 8632665863264543598}
   - component: {fileID: 937311815672038}
   - component: {fileID: 8439294397817206036}
+  - component: {fileID: 3837863118317003898}
   m_Layer: 0
   m_Name: GoldenStar
   m_TagString: Untagged
@@ -113,7 +114,7 @@ CircleCollider2D:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 438464054046524551}
-  m_Enabled: 1
+  m_Enabled: 0
   m_Density: 1
   m_Material: {fileID: 0}
   m_IsTrigger: 1
@@ -121,7 +122,7 @@ CircleCollider2D:
   m_UsedByComposite: 0
   m_Offset: {x: 0, y: 0}
   serializedVersion: 2
-  m_Radius: 0.38
+  m_Radius: 0.26
 --- !u!114 &8439294397817206036
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -141,3 +142,75 @@ MonoBehaviour:
   feedbackColor: {r: 1, g: 0.8901961, b: 0.32156864, a: 1}
   baseFallSpeed: 4.6
   baseSpinDegrees: 88
+--- !u!60 &3837863118317003898
+PolygonCollider2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 438464054046524551}
+  m_Enabled: 1
+  m_Density: 1
+  m_Material: {fileID: 0}
+  m_IsTrigger: 1
+  m_UsedByEffector: 0
+  m_UsedByComposite: 0
+  m_Offset: {x: 0, y: 0}
+  m_SpriteTilingProperty:
+    border: {x: 0, y: 0, z: 0, w: 0}
+    pivot: {x: 0.517, y: 0.534}
+    oldSize: {x: 0.89824563, y: 0.89824563}
+    newSize: {x: 1, y: 1}
+    adaptiveTilingThreshold: 0.5
+    drawMode: 0
+    adaptiveTiling: 0
+  m_AutoTiling: 0
+  m_Points:
+    m_Paths:
+    - - {x: 0.15315086, y: -0.19896139}
+      - {x: 0.24437894, y: -0.20247017}
+      - {x: 0.33209825, y: -0.20597893}
+      - {x: 0.4233263, y: -0.2094877}
+      - {x: 0.4338526, y: -0.2094877}
+      - {x: 0.4338526, y: -0.19545262}
+      - {x: 0.37069473, y: -0.12527718}
+      - {x: 0.23034385, y: 0.02910879}
+      - {x: 0.2233263, y: 0.05016142}
+      - {x: 0.2478877, y: 0.102793}
+      - {x: 0.26543155, y: 0.16244213}
+      - {x: 0.3005193, y: 0.2536702}
+      - {x: 0.31104562, y: 0.28174037}
+      - {x: 0.32858947, y: 0.3273544}
+      - {x: 0.33209825, y: 0.3413895}
+      - {x: 0.32157192, y: 0.3519158}
+      - {x: 0.31455436, y: 0.3519158}
+      - {x: 0.26543155, y: 0.33086318}
+      - {x: 0.09701051, y: 0.2536702}
+      - {x: 0.02683507, y: 0.22560002}
+      - {x: -0.022287738, y: 0.27121407}
+      - {x: -0.14860353, y: 0.3659509}
+      - {x: -0.21176143, y: 0.41858247}
+      - {x: -0.23281406, y: 0.41858247}
+      - {x: -0.23632284, y: 0.41156495}
+      - {x: -0.22930528, y: 0.34840703}
+      - {x: -0.20123512, y: 0.09928423}
+      - {x: -0.21877897, y: 0.08174037}
+      - {x: -0.41176143, y: -0.04457542}
+      - {x: -0.45737547, y: -0.076154366}
+      - {x: -0.46439302, y: -0.08668069}
+      - {x: -0.46439302, y: -0.10071577}
+      - {x: -0.36965618, y: -0.11825963}
+      - {x: -0.33807722, y: -0.12527718}
+      - {x: -0.26790178, y: -0.13931227}
+      - {x: -0.20123512, y: -0.15334736}
+      - {x: -0.15562107, y: -0.1603649}
+      - {x: -0.13105968, y: -0.23404911}
+      - {x: -0.088954404, y: -0.38843507}
+      - {x: -0.08193686, y: -0.41299647}
+      - {x: -0.071410544, y: -0.45510176}
+      - {x: -0.06088423, y: -0.47966316}
+      - {x: -0.057375457, y: -0.47966316}
+      - {x: -0.046849143, y: -0.4761544}
+      - {x: -0.011761421, y: -0.41299647}
+      - {x: 0.033852614, y: -0.33229473}
+      - {x: 0.10753683, y: -0.19545262}
